@@ -1,40 +1,10 @@
-import { useEffect, useState } from "react";
-import { useTranslation } from "react-i18next";
-
-interface RemoteTranslations {
-  [key: string]: string;
-}
-
 interface SubPageBannerProps {
   image: string;
   title: string;
   subtitle: string;
 }
 
-// Example fetch function
-async function fetchTranslationKeys(lang: string): Promise<RemoteTranslations> {
-  const res = await fetch(`/api/translations?lang=${lang}`);
-  if (!res.ok) throw new Error("Failed to fetch translations");
-  return res.json();
-}
-
 export default function SubPageBanner({ image, title, subtitle }: SubPageBannerProps) {
-  const { t, i18n } = useTranslation();
-  const [remoteTranslations, setRemoteTranslations] = useState<RemoteTranslations>({});
-
-  useEffect(() => {
-    async function loadTranslations() {
-      try {
-        const data = await fetchTranslationKeys(i18n.language);
-        setRemoteTranslations(data);
-      } catch (err) {
-        console.error("Translation API error:", err);
-      }
-    }
-
-    loadTranslations();
-  }, [i18n.language]);
-
   return (
     <section
       className="relative h-[500px] bg-cover bg-center flex items-center justify-center text-white text-center px-4"

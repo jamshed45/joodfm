@@ -12,8 +12,8 @@ function Home() {
     <>
       <HeroSlider />
       <AboutSection />
-      <PhilosophySection />
       <TechnicalService />
+      <PhilosophySection />
       <SolutionsUnit />
       <SoftServices />
       <ClientLogo />

@@ -2,11 +2,23 @@
 
 import { useTranslation } from "react-i18next";
 
-const services = Array(4).fill({
-  icon: "https://img.icons8.com/ios-filled/50/000000/paint-roller.png",
-  titleKey: "paintingTitle",
-  descKey: "paintingDesc",
-});
+const services = [
+  {
+    icon: "👤",
+    titleKey: "homeContent.dedicatedManagerTitle",
+    descKey: "homeContent.dedicatedManagerDesc",
+  },
+  {
+    icon: "🛠️",
+    titleKey: "homeContent.scheduledMaintenanceTitle",
+    descKey: "homeContent.scheduledMaintenanceDesc",
+  },
+  {
+    icon: "🚨",
+    titleKey: "homeContent.emergencySupportTitle",
+    descKey: "homeContent.emergencySupportDesc",
+  },
+];
 
 export default function SoftServices() {
   const { t } = useTranslation();
@@ -14,29 +26,21 @@ export default function SoftServices() {
   return (
     <div className="bg-gray-50 text-gray-800 py-10">
       <div className="text-center">
-        <div className="pre-heading-tag">{t("softServices")}</div>
-        <h2 className="big-heading-1">
-        {t("mainTitle")}
-      </h2>
+        <div className="pre-heading-tag">{t("homeContent.softServices")}</div>
+        <h2 className="big-heading-1">{t("homeContent.mainTitle")}</h2>
       </div>
 
-      
-
       {/* Services */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mt-10 px-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mt-10 px-4">
         {services.map((service, idx) => (
           <div
             key={idx}
-            className="bg-white p-6 rounded-lg shadow-sm text-center border"
+            className="bg-white p-6 rounded-lg shadow-sm text-center"
           >
-            <img
-              src="assets/images/icon1.png"
-              alt="icon"
-              className="mx-auto mb-4 w-10 h-10"
-            />
-            <h3 className="small-heading-1">
-              {t(service.titleKey)}
-            </h3>
+            <div className="text-4xl mb-4">
+            {service.icon}
+            </div>
+            <h3 className="small-heading-1">{t(service.titleKey)}</h3>
             <p className="text-sm text-gray-600">{t(service.descKey)}</p>
           </div>
         ))}

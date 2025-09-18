@@ -8,21 +8,28 @@ import {
 import { useSettings } from "../context/SettingsContext";
 
 export default function Footer() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { settings, loading } = useSettings();
 
   if (loading || !settings) return null;
 
+    const logo =
+    i18n.language === "ar"
+      ? "assets/images/joodfm-logo-ar.svg"
+      : "assets/images/joodfm-logo-en.svg";
+
   return (
-    <footer className="footer bg-black text-white py-10">
+    <footer className="footer bg-black text-white">
       <div className="jd-main-container px-4">
         {/* Logo + Socials */}
         <div className="flex flex-col md:flex-row justify-between items-center border-b border-[#AE79AB] pb-6">
+          <a href="/" className="bg-white p-2 rounded">
           <img
-            src="/assets/images/joodfm-logo.png"
-            alt="Jood Logo"
-            className="h-20 mb-4 md:mb-0"
+            src={logo}
+            alt="Jood FM Logo"
+            className="h-25 w-auto object-contain"
           />
+        </a>
           <div className="flex space-x-4 text-xl">
             {settings.facebook_url && (
               <a
@@ -93,7 +100,7 @@ export default function Footer() {
               </li>
               <li>
                 <a href="/about" className="footer-nav-link hover:underline">
-                  {t("aboutUs")}
+                  {t("about")}
                 </a>
               </li>
               <li>

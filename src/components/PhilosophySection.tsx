@@ -1,6 +1,7 @@
 
 import { useTranslation } from "react-i18next";
 import { BsChevronRight } from "react-icons/bs";
+import parse from "html-react-parser";
 
 export default function PhilosophySection() {
   const { t, i18n } = useTranslation();
@@ -38,20 +39,19 @@ export default function PhilosophySection() {
         <img
           src="assets/images/philosophy.png"
           alt="Philosophy"
-          className="w-full rounded-2xl shadow-card"
+          className="w-full rounded-2xl shadow-card mb-2"
         />
 
         {/* Text Content */}
         <div>
           <h2 className="big-heading-1">
-            {t("ourPhilosophy")}
+            {t("homeContent.howWeSucceed")}
           </h2>
 
-          <p className="mb-3">
-            {t("philosophyIntro")}
-          </p>
+        {parse(t("homeContent.howWeSucceedDetail"))}
 
-          <p className="italic text-lightgray mb-6">{t("philosophyQuote")}</p>
+
+          {/* <p className="italic text-lightgray mb-6">{t("philosophyQuote")}</p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {items.map((item, idx) => (
@@ -65,7 +65,7 @@ export default function PhilosophySection() {
                 </div>
               </div>
             ))}
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

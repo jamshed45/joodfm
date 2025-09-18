@@ -9,6 +9,56 @@
   "partners": "Partners & Projects",
   "contactUs": "Contact",
 
+  "homeContent" : {
+    
+    "whoWeAre": "Who We Are?",
+    "whoWeAreSubtitle": "Jood FM ® is an integrated Facilities Management company",
+    "whoWeAreDetail": "At Jood Facilities Management, we specialize in delivering reliable, efficient, and comprehensive facility services that enhance the value, safety, and performance of your properties. Backed by years of industry experience, a skilled workforce, and cutting-edge solutions, we serve a diverse range of sectors—from commercial and residential to industrial and governmental.",
+
+    "whatWeOffer" : "What We Offer",
+    "whatWeOfferDetail" : "At Jood FM®, we provide customized and comprehensive facilities management services to organizations across the Kingdom of Saudi Arabia.",
+    "ourApproach" : "Our Approach",
+    "serviceDelivery": {
+    "intro": "We build our service delivery model around your unique needs, taking full responsibility for:",
+    "points": "<ul class='list-disc list-inside ml-4'><li>Cost control and efficiency</li><li>Service quality and consistency</li><li>Operational performance and compliance</li></ul>",
+    "conclusion": "Whether you're looking to fully outsource your property management or just a part of it, <b>Jood FM®</b> has the systems, experience, and people to deliver world-class service — every time."
+  },
+
+
+  "howWeSucceed": "How We Succeed",
+
+  "howWeSucceedDetail": "<p className='mb-4'>At Jood FM®, we take a strategic approach to facilities management by analyzing each client’s operational objectives in depth. This allows us to create customized facilities management plans tailored to their unique business needs.</p><p className='mb-4'>We provide all necessary resources — including trained personnel, modern systems, and proven management techniques — to efficiently manage and operate facilities across various sectors.</p><p className='mb-4'>Our goal is to consistently deliver high-performance, cost-effective, and reliable facility management solutions that exceed industry standards.</p>",
+
+  "whyWeDoIt": "Why We Do It",
+  "whyWeDoItDetail": "At Jood, we’re driven by a commitment to create clean, safe, and high-performing environments that allow our clients to thrive. We see facility management not just as a service—but as a responsibility to the people and spaces we serve.",
+
+  "whatSetsUsApart": "What Sets Us Apart",
+  "whatSetsUsApartDetail": "At Jood FM®, we differentiate ourselves through our unwavering commitment to quality, innovation, and customer satisfaction. Our unique approach combines industry expertise with cutting-edge technology to deliver tailored solutions that meet the specific needs of each client.",
+
+  "deepUnderstanding" : "Deep Understanding",
+  "deepUnderstandingDetail" : "We begin every partnership by gaining a clear understanding of your operational needs and objectives. This enables us to develop tailored facility management solutions that align with your actual business requirements.",
+
+  "strategicPartnership" : "Strategic Partnership",
+  "strategicPartnershipDetail" : "Our goal is to establish a lasting relationship based on mutual respect, transparency, and a deep understanding of your expectations. We view ourselves not just as a service provider, but as an extension of your team.",
+
+  "softServices": "Service Commitment",
+  "mainTitle": "Our Commitment to You",
+
+  "dedicatedManagerTitle": "Dedicated Account Manager",
+  "dedicatedManagerDesc": "A single point of contact is assigned to every client, ensuring seamless communication and efficient issue resolution through a clear escalation process.",
+
+  "scheduledMaintenanceTitle": "Scheduled Maintenance",
+  "scheduledMaintenanceDesc": "We follow a strict preventive maintenance schedule to reduce downtime, enhance performance, and extend asset life.",
+
+  "emergencySupportTitle": "Emergency Support — 24/7",
+  "emergencySupportDesc": "Our team is available 24/7 to respond to emergencies promptly, ensuring your operations remain uninterrupted at all times."
+
+
+  },
+
+
+
+
   "ourPhilosophy": "Our Philosophy",
   "philosophyIntro": "Successful outcomes should be achieved through a mutual understanding partnership...",
   "philosophyQuote": "Along the way, we have enjoyed the trust, respect and privilege of serving institutional clients around the kingdom",
@@ -106,6 +156,57 @@
     "formEmailPlaceholder": "Your Email",
     "formMessagePlaceholder": "Your message...",
     "formSubmit": "Send Message"
+  },
+
+"aboutUs": {
+  "link": "/about-us",
+  "bannerTitle": "About Us",
+  "bannerSubtitle": "Learn more about our mission and team",
+  "Title": "Our Story",
+  "Content": "<p className='mb-4'>Founded with a vision to redefine facilities management in the Kingdom of Saudi Arabia, Jood FM® began its journey with a simple principle: to deliver reliable, efficient, and smart facility solutions that serve people, spaces, and progress.</p><p className='mb-4'>What started with a team of dedicated specialists has grown into a nationwide service provider, trusted by clients across diverse sectors — from government institutions to private enterprises.</p><p className='mb-4'>At our core, we believe that excellence in facilities management directly contributes to operational success, and we are proud to be part of our clients’ continuous growth.</p>",
+  "ourMission": "Our Mission",
+  "ourMissionDetail": "To empower organizations to focus on their core business by being the most trusted partner in delivering smart, seamless, and sustainable facility management across the Kingdom of Saudi Arabia.",
+  "ourVision": "Our Vision",
+  "ourVisionDetail": "To simplify operational complexities for our clients by providing proactive, high-quality facility management services that ensure safe, efficient, and well-maintained environments — enabling them to focus on achieving their business goals.",
+  "ourPhilosophy": "Our Philosophy",
+  "ourPhilosophyTitle": "we believe that successful outcomes",
+  "ourPhilosophyDetail": "<p>At Jood FM®, we believe that successful outcomes are built on mutual understanding and long-term partnerships. By working closely with each client, we are able to support and enhance their core operations while aligning with their strategic goals.</p><p>Over the years, we’ve earned the trust and respect of institutional clients across the Kingdom — a privilege we continue to value deeply.</p>",
+  "gains": {
+    "badge": "Gains & Benefits",
+    "title": "Why Businesses Choose",
+    "companyName": "Jood Facility Management",
+    "description": "Partnering with Jood Facility Management gives your organization measurable advantages:",
+    "benefitsList": [
+      "Lower operational and maintenance costs through efficient service delivery",
+      "Reduced equipment downtime with proactive and preventive maintenance solutions",
+      "Clean, safe, and fully compliant facilities that meet industry and government standards",
+      "Simplified vendor and service management through a single reliable partner",
+      "Confidence and peace of mind knowing your property is managed by trusted professionals"
+    ]
   }
+},
+
+
+  "service":{
+    "link": "/services",
+    "bannerTitle": "Our Services",
+    "bannerSubtitle": "Discover the services we offer"
+  },
+
+  "careers": {
+    "link": "/career",
+    "bannerTitle": "Join Our Team",
+    "bannerSubtitle": "Explore career opportunities with us"
+  },
+
+"partner": {
+  "link": "/partners",
+  "bannerTitle": "Our Partners & Projects",
+  "bannerSubtitle": "See who we work with and our successful projects.",
+  "Title": "Trusted by Leading Organizations Across Saudi Arabia",
+"Content": "From government institutions to private enterprises, our client partnerships reflect our reputation for delivering exceptional facilities management services across all sectors.<br><br>We are proud to serve a diverse portfolio of clients in:<ul class='list-disc pl-6 mt-3 space-y-2 text-gray-700'><li>Government & Public Institutions</li><li>Commercial & Corporate Offices</li><li>Hospitality & Retail</li><li>Industrial & Manufacturing</li><li>Education & Healthcare</li></ul>"
+
+}
+
 
 }

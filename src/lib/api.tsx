@@ -14,7 +14,19 @@ export async function fetchTranslationKeys(lang = 'en') {
   return response.data;
 }
 
+export async function fetchSlides() {
+  const response = await axios.get(`${API_BASE_URL}/hero-slides`);
+  return response.data.slides;  // return array
+}
+
+
 export async function fetchClientLogos() {
   const response = await axios.get(`${API_BASE_URL}/client-logos`);
   return response.data.logos;
+}
+
+
+export async function projects() {
+  const response = await axios.get(`${API_BASE_URL}/projects`);
+  return response.data.data;
 }

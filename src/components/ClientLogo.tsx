@@ -6,7 +6,7 @@ import { Autoplay } from 'swiper/modules';
 import { fetchClientLogos } from '../lib/api';
 
 // ✅ Swiper styles
-// import 'swiper/css';
+import 'swiper/css';
 
 const ClientLogo = () => {
   const [logos, setLogos] = useState<string[]>([]);
@@ -23,11 +23,15 @@ const ClientLogo = () => {
     loadLogos();
   }, []);
 
+  // ✅ Ensure logos repeat if too few
+  const repeatedLogos =
+    logos.length > 0 ? [...Array(20)].flatMap(() => logos) : [];
+
   return (
-    <div dir="ltr" className="max-w-6xl mx-auto mt-16 px-4 py-2">
+    <div dir="ltr" className="w-full bg-white py-6">
       <Swiper
         modules={[Autoplay]}
-        spaceBetween={20}
+        spaceBetween={0} // ❌ no space between logos
         slidesPerView={2}
         autoplay={{ delay: 2000, disableOnInteraction: false }}
         breakpoints={{
@@ -35,14 +39,14 @@ const ClientLogo = () => {
           768: { slidesPerView: 4 },
           1024: { slidesPerView: 6 }
         }}
-        loop={true}
+        loop={true} // ✅ infinite loop
       >
-        {logos.map((logo, idx) => (
+        {repeatedLogos.map((logo, idx) => (
           <SwiperSlide key={idx}>
             <img
               src={logo}
               alt={`client-${idx}`}
-              className="object-contain h-12 mx-auto"
+              className="object-contain h-16 w-full"
             />
           </SwiperSlide>
         ))}

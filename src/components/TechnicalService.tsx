@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { FaPlug, FaSnowflake, FaVideo } from "react-icons/fa";
+import parse from "html-react-parser";
 
 export default function OMTechnicalServices() {
   const { t, i18n } = useTranslation();
@@ -34,13 +35,16 @@ export default function OMTechnicalServices() {
         {/* Section Tag */}
         <div className="text-center">
         <span className="pre-heading-tag">
-          {t("technicalServices")}
+          {t("homeContent.whatWeOffer")}
         </span>
 
         {/* Section Heading */}
-        <h2 className="big-heading-1">
+        {/* <h2 className="big-heading-1">
           {t("omTechnicalServices")}
-        </h2>
+        </h2> */}
+        <p className="pt-5 pb-10">
+          {t("homeContent.whatWeOfferDetail")}
+        </p>
         </div>
 
         {/* Services Grid */}
@@ -60,7 +64,26 @@ export default function OMTechnicalServices() {
             </div>
           ))}
         </div>
+
+        <div className="mt-12 text-primary text-4xl font-bold">{t("homeContent.ourApproach")}</div>
+        <p className="mt-5">
+          {t("homeContent.serviceDelivery.intro")}
+        </p>
+        <p className="mt-5">
+          {parse(t("homeContent.serviceDelivery.points"))}
+        </p>
+        <p className="mt-5">
+          {parse(t("homeContent.serviceDelivery.conclusion"))}
+        </p>
+        <a 
+  className="btn-secondary block mx-auto w-[300px] my-8 text-center" 
+  href="#"
+>
+  Learn More About Our Services
+</a>
       </div>
+      
+
     </section>
   );
 }

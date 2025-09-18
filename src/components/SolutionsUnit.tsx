@@ -6,12 +6,8 @@ export default function SolutionsUnit() {
   const isRTL = i18n.language === "ar";
 
   const services = [
-    { title: t("connectiveMaintenance"), desc: t("serviceDesc") },
-    { title: t("energyManagement"), desc: t("serviceDesc") },
-    { title: t("predictiveMaintenance"), desc: t("serviceDesc") },
-    { title: t("evaluatingAlternativeSolutions"), desc: t("serviceDesc") },
-    { title: t("emergencyMaintenance"), desc: t("serviceDesc") },
-    { title: t("plannedMaintenance"), desc: t("serviceDesc") },
+    { title: t("homeContent.deepUnderstanding"), desc: t("homeContent.deepUnderstandingDetail") },
+    { title: t("homeContent.strategicPartnership"), desc: t("homeContent.strategicPartnershipDetail") },
   ];
 
   const stats = [
@@ -31,21 +27,28 @@ export default function SolutionsUnit() {
           dir={isRTL ? "rtl" : "ltr"}
         >
           {/* Heading */}
-          <h2 className="big-heading-1">
-            {t("solutionsUnit")}
-          </h2>
+          
 
           <div className="grid md:grid-cols-2 gap-8 items-start">
+            
             {/* Text & Services */}
             <div>
+              <h2 className="big-heading-1">
+            {t("homeContent.whyWeDoIt")}
+          </h2>
               <p className="text-gray-700 mb-6 leading-relaxed text-sm">
-                {t("solutionsUnitIntro")}
+                {t("homeContent.whyWeDoItDetail")}
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+              <h2 className="big-heading-1">
+                {t("homeContent.whatSetsUsApart")}
+              </h2>
+       
+
+              <div className="grid grid-cols-1  gap-x-6 gap-y-4">
                 {services.map((service, idx) => (
                   <div key={idx} className="flex items-start gap-2">
-                    <BsChevronRight className="text-primary text-[20px] font-bold" />
+                  
                     <div>
                       <h4 className="small-heading-2">
                         {service.title}

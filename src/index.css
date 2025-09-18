@@ -53,6 +53,11 @@
     @apply bg-amber-50 text-white py-2 px-6 rounded-xl hover:bg-amber-100 transition;
   }
 
+  .btn-secondary {
+    @apply inline-block bg-purple text-white py-2 px-6 rounded-xl 
+         hover:bg-purple transition text-center;
+  }
+
   .btn-outline {
     @apply border border-amber-100 text-3xl py-2 px-6 rounded-xl hover:bg-amber-100 hover:text-white transition;
   }
@@ -99,6 +104,10 @@
     @apply inline-block bg-secondary text-white text-[16px] font-semibold px-10 py-2 rounded-xl mb-6;
   }
 
+   .btn-primary {
+    @apply bg-secondary hover:bg-secondary text-white font-semibold px-6 py-3 rounded-lg w-fit;
+  }
+
   .big-heading-1 {
     @apply text-primary text-3xl md:text-4xl font-bold mb-6;
   }
@@ -117,7 +126,7 @@
   }
 
   .footer {
-    @apply bg-purple text-[#EFC0EC] pt-10 pb-6;
+    @apply bg-purple text-[#EFC0EC] pt-3 pb-6;
   }
 
   .footer-heading {
@@ -147,5 +156,24 @@
   .footer-nav-link:hover::after {
     width: 100%;
   }
+
+  .swiper-button-next,
+.swiper-button-prev {
+  color: white;         /* arrow color */
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px; /* arrow size */
+  color:white;
+}
+
 
 }

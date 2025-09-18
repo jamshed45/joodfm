@@ -93,7 +93,7 @@ const ContactUs = () => {
       </div>
 
       {/* Google Map */}
-      <div className="h-64 w-full overflow-hidden">
+      <div className="h-90 w-full overflow-hidden">
         <iframe
           title="Google Map"
           className="w-full h-full"
