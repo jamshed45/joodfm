@@ -1,5 +1,5 @@
-import SubPageBanner from "../components/SubPageBanner";
-import ContactCard from "../components/ContactCard";
+import SubPageBanner from "../sections/SubPageBanner";
+import ContactCard from "../sections/ContactCard";
 import { FaMapMarkerAlt, FaEnvelope, FaPhone } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
 

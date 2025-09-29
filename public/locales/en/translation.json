@@ -2,110 +2,176 @@
 
   "welcome": "Welcome to Jood FM",
   "explore": "Explore Solutions",
+
+"headerMenu": {
   "home": "Home",
   "about": "About Us",
   "services": "Services",
+  "servicesDropdown": {
+    "electricalLighting": "Electrical and Lighting",
+    "hvac": "Air Conditioning (HVAC)",
+    "generator": "Generator",
+    "plumbing": "Plumbing and Water Treatment",
+    "electromechanical": "Electromechanical Systems",
+    "fireSecurityCCTV": "Fire, Security, and CCTV",
+    "dataCables": "Data and Low Current Cables Installation"
+  },
   "career": "Career",
   "partners": "Partners & Projects",
-  "contactUs": "Contact",
-
-  "ourPhilosophy": "Our Philosophy",
-  "philosophyIntro": "Successful outcomes should be achieved through a mutual understanding partnership...",
-  "philosophyQuote": "Along the way, we have enjoyed the trust, respect and privilege of serving institutional clients around the kingdom",
-  "deepUnderstanding": "Deep Understanding",
-  "deepUnderstandingDesc": "Understanding our clients requirements then create solutions to be aligned with their objectives actual needs.",
-  "partnership": "Partnership",
-  "partnershipDesc": "To build an enduring partnership with our clients, based on mutual respect and a shared understanding of clients exact needs",
-  "accountManager": "Account Manager",
-  "accountManagerDesc": "Single Point Of Contact & Escalation Process",
-  "emergencyContact": "Emergency Contact",
-  "emergencyContactDesc": "24/7 service",
-
-  "softServices": "Soft Services",
-  "mainTitle": "Environmental & Soft Services",
-  "paintingTitle": "Painting",
-  "paintingDesc": "Successful outcomes should be achieved through a mutual understanding partnership with each client in order to strongly",
+  "contactUs": "Contact"
+},
 
 
+  "whoWeAre": {
+    "whoWeArePreheading": "Who We Are",
+    "whoWeAreHeading": "Jood Facilities Management",
+    "whoWeAreDesc": "At Jood Facilities Management, we specialize in delivering reliable, efficient, and comprehensive facility services that enhance the value, safety, and performance of your properties. Backed by years of industry experience, a skilled workforce, and cutting-edge solutions, we serve a diverse range of sectors—from commercial and residential to industrial and governmental."
 
-  "contactTitle": "Contact With Us!",
-  "address": "Jood Facility Management 7629 Ibn Murshid, Ar Rawdah, Riyadh,\nKingdom of Saudi Arabia",
-  "call": "Call Us",
-  "mail": "Mail Us",
-  "quickLinks": "Quick Links",
-  "home": "Home",
-  "aboutUs": "About Us",
-  "services": "Services",
-  "contactUs": "Contact Us",
-  "rights": "All Rights Reserved.",
-
-
-  "technicalServices": "Technical Services",
-  "omTechnicalServices": "O&M Technical Services",
-  "lightingElectricity": "Lighting & Electricity",
-  "lightingElectricityDesc": "Successful outcomes should be achieved through a mutual understanding partnership with each client in order to strongly support & develop their key operations and long term objectives.",
-  "airConditioning": "Air Conditioning (HVAC)",
-  "airConditioningDesc": "Successful outcomes should be achieved through a mutual understanding partnership with each client in order to strongly support & develop their key operations and long term objectives.",
-  "fireSecuritySystems": "Fire and Security Systems (CCTV)",
-  "fireSecuritySystemsDesc": "Successful outcomes should be achieved through a mutual understanding partnership with each client in order to strongly support & develop their key operations and long term objectives.",
-
-    "solutionsUnit": "Solutions Unit",
-  "solutionsUnitIntro": "Jood® Solutions Unit (JSU) provides tailored solutions for our clients as we act as a strategic partner and cover all aspects of facilities management; from basic requirements to implementing and organizing total facilities management packages. We help our partners better serve their needs, close operational gaps, and improve income stability and growth.",
-  
-  "connectiveMaintenance": "Connective Maintenance",
-  "energyManagement": "Energy Management",
-  "predictiveMaintenance": "Predictive Maintenance",
-  "evaluatingAlternativeSolutions": "Evaluating Alternative Solutions",
-  "emergencyMaintenance": "Emergency Maintenance",
-  "plannedMaintenance": "Planned Maintenance",
-  "serviceDesc": "Successful outcomes should be achieved through a mutual understanding.",
-  
-  "perYear": "/Year",
-  "keepFullFaith": "Keep Full Faith",
-  "perAddress": "/Address",
-  "consultingBranch": "Consulting Branch",
-  "perConsultant": "/Consultant",
-  "professionalDedicated": "Professional & Dedicated",
-  "perClients": "/Clients",
-  "happyTrustCustomers": "Happy and Trust Customers",
-  
-  "solutionsImageAlt": "Meeting",
-  "trustedManagement": "Trusted Management Company For Business & Government",
-
-
-    "hero1": {
-    "title": "Welcome to Our Platform",
-    "description": "We provide top-quality services to help your business grow.",
-    "button": "Get Started"
   },
-  "hero2": {
-    "title": "Your Success, Our Mission",
-    "description": "Partner with us for innovative and reliable solutions.",
-    "button": "Learn More"
+
+  "whatWeOffer": {
+    "whatWeOfferPreheading": "What We Offer",
+    "whatWeOfferHeading": "Customized & Comprehensive Facilities Management Services",
+    "whatWeOfferDesc": "At Jood FM®, we provide customized and comprehensive facilities management services to organizations across the Kingdom of Saudi Arabia.",
+    "ourApproch": "Our Approach",
+    "ourApprochDetail" : "We build our service delivery model around your unique needs, taking full responsibility for:",
+    "listItem1" : "Cost control and efficiency",
+    "listItem2" : "Service quality and consistency",
+    "listItem3" : "Operational performance and compliance",
+    "endPara" : "Whether you're looking to fully outsource your property management or just a part of it, Jood FM® has the systems, experience, and people to deliver world-class service — every time."
   },
+
+  "btn" : {
+    "learnAboutServices" : "Learn More about our services"
+  },
+
+  "stats" :
+  {
+    "trustedManagementPreheading": "Trusted Management",
+    "trustedManagementHeading": "Trusted Management Company For Business & Government",
+    "perYear": "/Year",
+    "keepFullFaith": "Keep Full Faith",
+    "perAddress": "/Address",
+    "consultingBranch": "Consulting Branch",
+    "perConsultant": "/Consultant",
+    "professionalDedicated": "Professional & Dedicated",
+    "perClients": "/Clients",
+    "happyTrustCustomers": "Happy and Trust Customers"
+  },
+
+  "highlights": {
+    "activeProjects": "Active Projects",
+    "emergencySupport": "Emergency Support",
+    "clientsKingdom": "Serving Clients Across the Kingdom",
+    "clientRetention": "Client Retention Rate"
+  },
+
+  "howWeSucceed" : {
+    "howWeSucceedHeading": "How We Succeed",
+    "howWeSucceedDesc": "<p class='mb-2'>At Jood FM®, we take a strategic approach to facilities management by analyzing each client’s operational objectives in depth. This allows us to create customized facilities management plans tailored to their unique business needs.</p><p  class='mb-2'>We provide all necessary resources — including trained personnel, modern systems, and proven management techniques — to efficiently manage and operate facilities across various sectors.</p><p  class='mb-2'>Our goal is to consistently deliver high-performance, cost-effective, and reliable facility management solutions that exceed industry standards.</p>"
+  },
+
+  "whyWeDoIt": {
+    "whyWeDoItPreheading": "Clients To Thrive",
+    "whyWeDoItHeading": "The Rationale for Our Approach",
+    "whyWeDoItDesc": "At Jood, our commitment is centered on fostering clean, safe, and high-performing environments that enable our clients to succeed. We regard facility management not merely as a service, but as a vital responsibility towards the people and spaces entrusted to our care.",
+    "whyWeDoItSubHeading": "Our Competitive Advantages",
+    "deepUnderstanding": {
+      "title": "Deep Understanding",
+      "desc": "We begin every partnership by gaining a clear understanding of your operational needs and objectives. This enables us to develop tailored facility management solutions that align with your actual business requirements."
+    },
+    "strategicPartnership": {
+      "title": "Strategic Partnership",
+      "desc": "Our goal is to establish a lasting relationship based on mutual respect, transparency, and a deep understanding of your expectations. We view ourselves not just as a service provider, but as an extension of your team."
+    }
+  },
+
+
+  "serviceCommitment": {
+    "serviceCommitmentPreheading": "Our Dedication",
+    "serviceCommitmentHeading": "Service Commitments",
+    "serviceCommitmentDesc": "Our mission is to empower our clients to thrive by delivering exceptional facilities management services that enhance operational efficiency, ensure safety, and create sustainable environments. We are committed to building lasting partnerships based on trust, transparency, and a deep understanding of our clients' unique needs.",
+    "dedicatedAccountManager": {
+      "title": "Dedicated Account Manager",
+      "desc": "A single point of contact is assigned to every client, ensuring seamless communication and efficient issue resolution through a clear escalation process."
+    },
+    "scheduledMaintenance": {
+      "title": "Scheduled Maintenance",
+      "desc": "We follow a strict preventive maintenance schedule to reduce downtime, enhance performance, and extend asset life."
+    },
+    "emergencySupport": {
+      "title": "Emergency Support — 24/7",
+      "desc": "Our team is available 24/7 to respond to emergencies promptly, ensuring your operations remain uninterrupted at all times."
+    } 
+  },
+
+
+  "footer": {
+    "footerDesc": "At Jood Facilities Management, we specialize in delivering reliable, efficient, and comprehensive facility services that enhance the value, safety, and performance of your properties. Backed by years of industry experience, a skilled workforce, and cutting-edge solutions, we serve a diverse range of sectors—from commercial and residential to industrial and governmental.",
+    "contactHeading": "Contact With Us!",
+    "address": "Jood Facility Management 7629 Ibn Murshid, Ar Rawdah, Riyadh,\nKingdom of Saudi Arabia",
+    "call": "Call Us",
+    "mail": "Mail Us",
+    "quickLinksHeading": "Quick Links",
+    "home": "Home",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "contactUs": "Contact Us",
+    "rights": "All Rights Reserved."
+  },
+
+    
+
+  "technicalServices": {
+    "electromechanicalSystems": {
+      "heading": "Electromechanical Systems",
+      "desc": "Maintenance of electromechanical systems ensures reliability, safety, and efficiency of critical infrastructure through routine inspections and preventive servicing, while corrective actions address unexpected issues. Strict compliance with safety and regulatory standards guarantees continuous operation."
+    },
+    "dataAndLowVoltage": {
+      "heading": "Data and Low Voltage Cabling",
+      "desc": "Data network and low-voltage cable maintenance ensures stable connectivity and optimal performance through periodic inspections, fault repairs, and efficiency testing, enhancing reliability and minimizing downtime."
+    },
+    "fireAndSecurity": {
+      "heading": "Fire and Security Systems (CCTV)",
+      "desc": "Fire and security systems (CCTV) maintenance ensures the reliability and continuous operation of surveillance and safety infrastructure through regular inspections, testing, fault resolution, and performance optimization to enhance protection and minimize risks."
+    },
+    "lightingElectricity": {
+      "heading": "Lighting & Electricity",
+      "desc": "Lighting and electricity maintenance ensures continuous power supply and efficient lighting systems through regular inspections, fault repairs, and component replacements to maintain safety and reliability."
+    },
+    "plumbing": {
+      "heading": "Plumbing",
+      "desc": "Plumbing maintenance ensures the efficiency of water supply and drainage systems through regular inspections, leak and blockage repairs, and replacement of faulty components to maintain safety and continuity."
+    }
+  },
+
+
+ 
+
+
 
     "contact": {
-    "bannerTitle": "Contact Us",
-    "bannerSubtitle": "Learn more about our mission and team",
-    "heading": "Contact Us",
-    "subheading": "We'd love to hear from you. Reach out to us using the form or the info below.",
-    "address": "Address",
-    "addressDetail": "7629 Ibn Murshid, Ar Rawdah, Riyadh, Kingdom of Saudi Arabia",
-    "addressLink": "See Map",
-    "email": "Email",
-    "emailDetail": "ibthemes21@gmail.com",
-    "emailLink": "Say Hello",
-    "phone": "Phone",
-    "phoneDetail": "+966 920009622",
-    "phoneLink": "Call now",
-    "formTitle": "Send us a message",
-    "formName": "Name",
-    "formEmail": "Email",
-    "formMessage": "Message",
-    "formNamePlaceholder": "Your Name",
-    "formEmailPlaceholder": "Your Email",
-    "formMessagePlaceholder": "Your message...",
-    "formSubmit": "Send Message"
+      "bannerTitle": "Contact Us",
+      "bannerSubtitle": "Learn more about our mission and team",
+      "heading": "Contact Us",
+      "subheading": "We'd love to hear from you. Reach out to us using the form or the info below.",
+      "address": "Address",
+      "addressDetail": "7629 Ibn Murshid, Ar Rawdah, Riyadh, Kingdom of Saudi Arabia",
+      "addressLink": "See Map",
+      "email": "Email",
+      "emailDetail": "ibthemes21@gmail.com",
+      "emailLink": "Say Hello",
+      "phone": "Phone",
+      "phoneDetail": "+966 920009622",
+      "phoneLink": "Call now",
+      "formTitle": "Send us a message",
+      "formName": "Name",
+      "formEmail": "Email",
+      "formMessage": "Message",
+      "formNamePlaceholder": "Your Name",
+      "formEmailPlaceholder": "Your Email",
+      "formMessagePlaceholder": "Your message...",
+      "formSubmit": "Send Message"
   }
 
 }

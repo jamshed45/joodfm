@@ -1,22 +1,34 @@
-import HeroSlider from "../components/HeroSlider"
-import AboutSection from "../components/AboutSection"
-import PhilosophySection from "../components/PhilosophySection"
-import TechnicalService from "../components/TechnicalService"
-import SolutionsUnit from "../components/SolutionsUnit"
-import SoftServices from "../components/SoftServices"
-import ClientLogo from "../components/ClientLogo"
+import HeroSlider from "../sections/HeroSlider"
+import AboutSection from "../sections/AboutSection"
+import PhilosophySection from "../sections/PhilosophySection"
+import TechnicalService from "../sections/TechnicalService"
+import TrustedManagement from "../sections/TrustedManagement"
+import SoftServices from "../sections/SoftServices"
+import ClientLogo from "../sections/ClientLogo"
+import WhoWeAre from "../sections/WhoWeAre"
+import WhatWeOffer from "../sections/WhatWeOffer"
+import HowWeSucceed from "../sections/HowWeSucceed"
+import WhYWeDoIt from "../sections/WhyWeDoIt"
+import ServiceCommitment from "../sections/ServiceCommitment"
 
 
 function Home() {
   return (
     <>
       <HeroSlider />
-      <AboutSection />
-      <PhilosophySection />
+      <WhoWeAre />
+      <WhatWeOffer />
       <TechnicalService />
+      <TrustedManagement />
+      <HowWeSucceed />
+      <WhYWeDoIt />
+      {/* <ServiceCommitment /> */}
+      {/* <AboutSection />
+      <PhilosophySection />
+      
       <SolutionsUnit />
-      <SoftServices />
-      <ClientLogo />
+      <SoftServices />*/}
+       <ClientLogo />  
     </>
   )
 }

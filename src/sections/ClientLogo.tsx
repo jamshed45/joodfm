@@ -24,7 +24,7 @@ const ClientLogo = () => {
   }, []);
 
   return (
-    <div dir="ltr" className="max-w-6xl mx-auto mt-16 px-4 py-2">
+    <div dir="ltr" className=" mt-16 px-4 py-2">
       <Swiper
         modules={[Autoplay]}
         spaceBetween={20}
@@ -42,7 +42,7 @@ const ClientLogo = () => {
             <img
               src={logo}
               alt={`client-${idx}`}
-              className="object-contain h-12 mx-auto"
+              className="object-contain h-20 mx-auto"
             />
           </SwiperSlide>
         ))}

@@ -1,13 +1,14 @@
-@import "tailwindcss";
 
-/* ✅ Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
+@import "tailwindcss";
+
 /* ✅ Custom Theme (Optional, if not using tailwind.config.js) */
 @theme {
-  --color-primary: #6c2b68;
-  --color-secondary: #495d8a;
+  --color-primary: #0f4295;
+  --color-secondary: #0a2e68;
+  --color-deepBlueOne: #051d43;
   --color-accent: #42508a;
   --color-lightgray: #5f5f5f;
   --color-neutral: #e6e6e6;
@@ -15,18 +16,31 @@
   --color-success: #34d399;
   --color-danger: #ef4444;
   --color-purple: #70386d;
+  --color-light-blue: #f4f8fc;
+  --color-blue: #267EAC;
+  --color-blue-hover: #1e5f7e;
 
   --font-size-jd-main-nav: 1rem;
 }
+@font-face {
+  font-family: "MadinaArabic";
+  src: url("/fonts/madani-arabic-regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 
 @layer base {
   html {
     scroll-behavior: smooth;
   }
 
+  
+
   body {
     font-family: "Poppins", sans-serif;
-    @apply text-[#616161] bg-[#F8F8F8];
+    @apply text-[#616161] ;
   }
 
   h1,
@@ -79,6 +93,18 @@
 }
 
 @layer utilities {
+
+    .font-english {
+    font-family: "Poppins", sans-serif;
+  }
+  .font-arabic {
+    font-family: "MadinaArabic", sans-serif;
+  }
+
+  .jd-main-container-full { 
+    @apply py-12 px-5;
+  }
+
   .jd-header-container {
     @apply max-w-7xl mx-auto;
   }
@@ -99,8 +125,11 @@
     @apply inline-block bg-secondary text-white text-[16px] font-semibold px-10 py-2 rounded-xl mb-6;
   }
 
+  .pre-heading {
+    @apply text-secondary text-[16px] font-semibold;
+  }
   .big-heading-1 {
-    @apply text-primary text-3xl md:text-4xl font-bold mb-6;
+    @apply text-primary text-3xl md:text-4xl font-bold  leading-snug;
   }
     .big-heading-2 {
     @apply text-primary text-2xl md:text-3xl font-bold mb-6;
@@ -121,31 +150,32 @@
   }
 
   .footer-heading {
-    @apply font-bold text-[1.30rem] text-white mb-2;
+    @apply font-bold text-[1.30rem] text-white mb-5;
   }
 
-  .footer-nav-link {
-    @apply relative inline-block text-[#c397c0] transition-colors duration-300;
-  }
+.footer-nav-link {
+  @apply relative inline-block text-blue-200 transition-colors duration-300;
+  padding-bottom: 4px; /* reserve space for underline */
+}
 
-  .footer-nav-link::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -4px;
-    width: 0%;
-    height: 2px;
-    background-color: #EFC0EC;
-    transition: width 0.3s ease;
-  }
+.footer-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0; /* stick inside instead of -4px */
+  width: 0%;
+  height: 2px;
+  background-color: #2b7fff;
+  transition: width 0.3s ease;
+}
 
-  .footer-nav-link:hover {
+.footer-nav-link:hover {
+  @apply text-blue-500;
+}
 
-    @apply relative inline-block text-[#9a6b97]
-  }
+.footer-nav-link:hover::after {
+  width: 100%;
+}
 
-  .footer-nav-link:hover::after {
-    width: 100%;
-  }
 
 }
